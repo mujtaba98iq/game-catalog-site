@@ -1,0 +1,1 @@
+import{Z as o,n as r,o as s}from"./chunk-6P6CRFKQ.js";var c=(n,i=300)=>{let e=r(o(n));return s(a=>{let t=n();if(!t){e.set(t);return}let u=setTimeout(()=>e.set(t),i);a(()=>clearTimeout(u))}),e.asReadonly()};export{c as a};

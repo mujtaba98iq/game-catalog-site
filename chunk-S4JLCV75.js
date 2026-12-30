@@ -1,0 +1,1 @@
+import{$ as n}from"./chunk-6P6CRFKQ.js";var u=e=>n({source:()=>({value:e.hasValue()?e.value():void 0,loading:e.isLoading()}),computation:({value:d,loading:i},a)=>d??(i?a?.value:void 0)});export{u as a};
